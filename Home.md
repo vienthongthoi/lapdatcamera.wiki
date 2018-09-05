@@ -1,0 +1,4 @@
+Welcome to the lapdatcamera wiki!
+Với nhiều năm kinh nghiệm trong lĩnh vực thiết kế thi công và lắp camera quan sát,chúng tôi nắm bắt được thị yếu của thị trường camera nói chung và khách hàng nói riêng,sàn lọc lựa chọn những sản phẩm đạt tiêu chuẩn tốt để phân phối và lắp đặt tại thị trường camera hồ chí minh.Đảm bảo những thiết bị mà chúng tôi lắp đặt luôn hoạt động tốt,giảm thiểu tối đa lỗi do nhà sản xuất hay những trục trặt kỹ thuật trong quá trình lắp đặt camera tại nhà riêng,công ty.
+
+Đến với công ty [lắp đặt camera tại tphcm](https://vienthongthoidai.com/) Viễn Thông Thời Đại khách hàng được tư vấn hỗ trợ kỹ thuật tận nơi khi khách hàng có nhu cầu lắp đặt hệ thống camera,chúng tôi hướng dẫn và đưa ra những phương án kỹ thuật tốt nhất về sản phẩm,thiết bị thi công lắp đặt,đưa ra những ý kiến hỗ trợ nhằm giúp khách hàng hiểu rõ hơn.
